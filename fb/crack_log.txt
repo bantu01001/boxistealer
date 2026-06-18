@@ -1,0 +1,7 @@
+[2026-06-17 19:11:10] [INFO] Application started
+[2026-06-17 19:18:00] [INFO] Application started
+[2026-06-17 19:19:16] [INFO] Application started
+[2026-06-17 19:19:21] [INFO] Phishing page created
+[2026-06-17 19:20:47] [INFO] Phishing server started on port 80
+[2026-06-17 19:21:27] [INFO] Application started
+[2026-06-17 19:21:30] [INFO] Phishing page created
